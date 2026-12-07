@@ -847,7 +847,7 @@ const Chatbot = () => {
                                                 <FaFileDownload className="text-base" /> Download ATS Resume PDF
                                             </a>
                                             <a
-                                                href="/Akash_resume_ATS.pdf"
+                                                href="/Akash_Pal_CV.pdf"
                                                 target="_blank"
                                                 rel="noreferrer"
                                                 className="w-full bg-white/5 border border-white/10 hover:border-accent text-white font-semibold py-2.5 px-4 rounded-xl transition-all flex items-center justify-center gap-2 text-xs cursor-pointer"
