@@ -840,8 +840,8 @@ const Chatbot = () => {
 
                                         <div className="space-y-2.5">
                                             <a
-                                                href="/Akash_resume_ATS.pdf"
-                                                download="Akash_Pal_Resume.pdf"
+                                                href="/Akash_Pal_CV.pdf"
+                                                download="Akash_Pal_CV.pdf"
                                                 className="w-full bg-gradient-to-r from-accent via-amber to-danger text-white font-bold py-3 px-4 rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2 text-xs cursor-pointer"
                                             >
                                                 <FaFileDownload className="text-base" /> Download ATS Resume PDF
